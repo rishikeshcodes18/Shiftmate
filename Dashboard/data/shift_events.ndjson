@@ -1,0 +1,120 @@
+{"author": "Revathi Shankar", "timestamp": "2026-12-03T21:05:00", "text": "Hi, new order from Rockfort Supplies. Order ORD401: 20 cartons of SKU-DAL-10KG, needed by 03:05."}
+{"author": "Revathi Shankar", "timestamp": "2026-12-03T21:07:00", "text": "Hi, new order from Rockfort Supplies. Order ORD402: 100 cartons of SKU-SUGAR-50KG, needed by 01:07."}
+{"author": "Mohan Das", "timestamp": "2026-12-03T21:14:00", "text": "We want to place order ORD201, 40 cartons of SKU-RICE-25KG, delivery by 00:14 please."}
+{"author": "Farhan Ali", "timestamp": "2026-12-03T21:16:00", "text": "We want to place order ORD101, 50 cartons of SKU-OIL-5L, delivery by 01:16 please."}
+{"author": "Latha Bhat", "timestamp": "2026-12-03T21:19:00", "text": "We want to place order ORD301, 80 cartons of SKU-DAL-10KG, delivery by 01:19 please."}
+{"author": "Revathi Shankar", "timestamp": "2026-12-03T21:30:00", "text": "We want to place order ORD403, 100 cartons of SKU-SUGAR-50KG, delivery by 00:30 please."}
+{"author": "Sundar Babu", "timestamp": "2026-12-03T21:38:00", "text": "We want to place order ORD404, 60 cartons of SKU-RICE-25KG, delivery by 00:38 please."}
+{"author": "Hari Prasad", "timestamp": "2026-12-03T21:39:00", "text": "Hi, new order from Sree Ganesh Mills. Order ORD302: 20 cartons of SKU-RICE-25KG, needed by 01:39."}
+{"author": "Sundar Babu", "timestamp": "2026-12-03T21:50:00", "text": "Hi, new order from Cauvery Agro. Order ORD405: 30 cartons of SKU-RICE-25KG, needed by 03:50."}
+{"author": "Rahul Verma", "timestamp": "2026-12-03T21:55:00", "text": "Hi, new order from Tirupati Stores. Order ORD202: 20 cartons of SKU-RICE-25KG, needed by 00:55."}
+{"author": "Revathi Shankar", "timestamp": "2026-12-03T22:10:00", "text": "Hi, new order from Rockfort Supplies. Order ORD406: 30 cartons of SKU-OIL-5L, needed by 02:10."}
+{"author": "Mohan Das", "timestamp": "2026-12-03T22:23:00", "text": "Hi, new order from Meenakshi Traders. Order ORD203: 30 cartons of SKU-DAL-10KG, needed by 02:23."}
+{"author": "Latha Bhat", "timestamp": "2026-12-03T22:27:00", "text": "Hi, new order from Coconut Valley. Order ORD303: 40 cartons of SKU-OIL-5L, needed by 02:27."}
+{"author": "Hari Prasad", "timestamp": "2026-12-03T22:30:00", "text": "We want to place order ORD304, 30 cartons of SKU-OIL-5L, delivery by 02:30 please."}
+{"author": "Sundar Babu", "timestamp": "2026-12-03T22:36:00", "text": "Please cancel ORD404, we no longer need this order."}
+{"author": "Mohan Das", "timestamp": "2026-12-03T22:37:00", "text": "We want to place order ORD204, 20 cartons of SKU-RICE-25KG, delivery by 02:37 please."}
+{"author": "Arjun Pandian", "timestamp": "2026-12-03T22:39:00", "text": "WMS update: ORD405 loaded at dock D3 and dispatched on vehicle TN-45-CT-2356."}
+{"author": "Dinesh Rao", "timestamp": "2026-12-03T22:45:00", "text": "Driver update: pickup truck for ORD402 will reach the gate around 00:15."}
+{"author": "Farhan Ali", "timestamp": "2026-12-03T22:50:00", "text": "We want to place order ORD102, 50 cartons of SKU-RICE-25KG, delivery by 02:50 please."}
+{"author": "Shalini Rao", "timestamp": "2026-12-03T22:58:00", "text": "We want to place order ORD205, 100 cartons of SKU-SUGAR-50KG, delivery by 02:58 please."}
+{"author": "Divya Selvam", "timestamp": "2026-12-03T23:04:00", "text": "Hi, new order from Vel Hardware. Order ORD103: 60 cartons of SKU-RICE-25KG, needed by 04:04."}
+{"author": "Arjun Pandian", "timestamp": "2026-12-03T23:06:00", "text": "WMS update: ORD401 assigned to dock D2 for loading."}
+{"author": "Divya Selvam", "timestamp": "2026-12-03T23:09:00", "text": "We want to place order ORD104, 80 cartons of SKU-DAL-10KG, delivery by 05:09 please."}
+{"author": "Revathi Shankar", "timestamp": "2026-12-03T23:17:00", "text": "Please book ORD407 for 80 cartons of SKU-DAL-10KG. Delivery due 04:17."}
+{"author": "Arjun Pandian", "timestamp": "2026-12-03T23:19:00", "text": "WMS update: ORD402 assigned to dock D4 for loading."}
+{"author": "Kavitha Selvan", "timestamp": "2026-12-03T23:23:00", "text": "Dock D5 is closed until 01:53 for repairs. Route new loading to D2."}
+{"author": "Prakash Gowda", "timestamp": "2026-12-03T23:38:00", "text": "We want to place order ORD305, 20 cartons of SKU-DAL-10KG, delivery by 03:38 please."}
+{"author": "Mohan Das", "timestamp": "2026-12-03T23:43:00", "text": "We want to place order ORD206, 100 cartons of SKU-OIL-5L, delivery by 03:43 please."}
+{"author": "Meera Joseph", "timestamp": "2026-12-03T23:48:00", "text": "We want to place order ORD306, 40 cartons of SKU-OIL-5L, delivery by 02:48 please."}
+{"author": "Mohan Das", "timestamp": "2026-12-04T00:12:00", "text": "Please book ORD207 for 40 cartons of SKU-DAL-10KG. Delivery due 03:12."}
+{"author": "Lakshmi Narayanan", "timestamp": "2026-12-04T00:24:00", "text": "We want to place order ORD105, 80 cartons of SKU-DAL-10KG, delivery by 04:24 please."}
+{"author": "Lakshmi Narayanan", "timestamp": "2026-12-04T00:29:00", "text": "Please book ORD106 for 60 cartons of SKU-DAL-10KG. Delivery due 03:29."}
+{"author": "Sathish Kannan", "timestamp": "2026-12-04T00:32:00", "text": "WMS update: ORD305 assigned to dock D1 for loading."}
+{"author": "Priya Natarajan", "timestamp": "2026-12-04T00:40:00", "text": "Do not use D1 for loading until 02:10. Use D5 instead."}
+{"author": "Anand Pillai", "timestamp": "2026-12-04T00:53:00", "text": "Driver update: pickup truck for ORD204 will reach the gate around 02:23."}
+{"author": "Ganesh Murugan", "timestamp": "2026-12-04T00:54:00", "text": "WMS update: ORD202 loaded at dock D3 and dispatched on vehicle TN-58-AN-1182."}
+{"author": "Divya Selvam", "timestamp": "2026-12-04T00:59:00", "text": "Hi, please change ORD104 to 50 cartons instead of 80. Everything else stays the same."}
+{"author": "Divya Selvam", "timestamp": "2026-12-04T01:10:00", "text": "Small change on ORD103: we need 100 cartons, earlier it was 60."}
+{"author": "Hari Prasad", "timestamp": "2026-12-04T01:18:00", "text": "Small change on ORD302: we need 50 cartons, earlier it was 20."}
+{"author": "Kavitha Selvan", "timestamp": "2026-12-04T01:22:00", "text": "Repairs done, D5 can be used for loading again from now."}
+{"author": "Sathish Kannan", "timestamp": "2026-12-04T01:29:00", "text": "WMS update: stock of SKU-DAL-10KG after recount is 863 cartons."}
+{"author": "Farhan Ali", "timestamp": "2026-12-04T01:30:00", "text": "Please book ORD107 for 50 cartons of SKU-OIL-5L. Delivery due 06:30."}
+{"author": "Revathi Shankar", "timestamp": "2026-12-04T01:37:00", "text": "Quantity for ORD407 is now 60 cartons, not 80. Please update."}
+{"author": "Meena Iyer", "timestamp": "2026-12-04T01:39:00", "text": "WMS update: ORD105 assigned to dock D1 for loading."}
+{"author": "Farhan Ali", "timestamp": "2026-12-04T01:40:00", "text": "Quantity for ORD101 is now 30 cartons, not 50. Please update."}
+{"author": "Mohan Das", "timestamp": "2026-12-04T01:59:00", "text": "Sorry, we have to cancel order ORD207. Please do not load it."}
+{"author": "Arjun Pandian", "timestamp": "2026-12-04T02:06:00", "text": "WMS update: ORD401 assigned to dock D5 for loading."}
+{"author": "Kavitha Selvan", "timestamp": "2026-12-04T02:20:00", "text": "Price of SKU-DAL-10KG at Trichy warehouse is now Rs 985 per unit (was Rs 960). Use the new rate from now."}
+{"author": "Revathi Shankar", "timestamp": "2026-12-04T02:21:00", "text": "Small change on ORD403: we need 60 cartons, earlier it was 100."}
+{"author": "Mohan Das", "timestamp": "2026-12-04T02:25:00", "text": "Small change on ORD203: we need 80 cartons, earlier it was 30."}
+{"author": "Sathish Kannan", "timestamp": "2026-12-04T02:29:00", "text": "WMS update: stock of SKU-SUGAR-50KG after recount is 271 cartons."}
+{"author": "Ramesh Thakur", "timestamp": "2026-12-04T02:53:00", "text": "Sri Kumaran Lines here. Truck for ORD301 is delayed on the highway, new ETA 03:33."}
+{"author": "Meena Iyer", "timestamp": "2026-12-04T03:01:00", "text": "WMS update: stock of SKU-RICE-25KG after recount is 232 cartons."}
+{"author": "Arun Sharma", "timestamp": "2026-12-04T03:10:00", "text": "Please book ORD108 for 100 cartons of SKU-DAL-10KG. Delivery due 09:10."}
+{"author": "Revathi Shankar", "timestamp": "2026-12-04T03:13:00", "text": "Hi, please change ORD402 to 50 cartons instead of 100. Everything else stays the same."}
+{"author": "Ganesh Murugan", "timestamp": "2026-12-04T03:17:00", "text": "WMS update: stock of SKU-SUGAR-50KG after recount is 475 cartons."}
+{"author": "Priya Natarajan", "timestamp": "2026-12-04T03:22:00", "text": "Dock D2 is closed until 05:52 for repairs. Route new loading to D5."}
+{"author": "Priya Natarajan", "timestamp": "2026-12-04T03:24:00", "text": "Price of SKU-SUGAR-50KG at Madurai warehouse is now Rs 2165 per unit (was Rs 2140). Use the new rate from now."}
+{"author": "Revathi Shankar", "timestamp": "2026-12-04T03:30:00", "text": "Hi, please change ORD403 to 40 cartons instead of 60. Everything else stays the same."}
+{"author": "Arun Sharma", "timestamp": "2026-12-04T03:52:00", "text": "Quantity for ORD108 is now 30 cartons, not 100. Please update."}
+{"author": "Arjun Pandian", "timestamp": "2026-12-04T03:53:00", "text": "WMS update: ORD403 loaded at dock D5 and dispatched on vehicle TN-45-FT-9332."}
+{"author": "Deepa Ramasamy", "timestamp": "2026-12-04T04:06:00", "text": "Price of SKU-OIL-5L at Coimbatore warehouse is now Rs 890 per unit (was Rs 800). Use the new rate from now."}
+{"author": "Ravi Kumar", "timestamp": "2026-12-04T04:12:00", "text": "Price of SKU-RICE-25KG at Chennai warehouse is now Rs 1450 per unit (was Rs 1490). Use the new rate from now."}
+{"author": "Naveen Raj", "timestamp": "2026-12-04T04:15:00", "text": "Shree Maruti Cargo here. Truck for ORD301 is delayed on the highway, new ETA 05:30."}
+{"author": "Sathish Kannan", "timestamp": "2026-12-04T04:20:00", "text": "WMS update: ORD301 assigned to dock D5 for loading."}
+{"author": "Mohan Das", "timestamp": "2026-12-04T04:28:00", "text": "Hi, please change ORD201 to 80 cartons instead of 40. Everything else stays the same."}
+{"author": "Divya Selvam", "timestamp": "2026-12-04T04:29:00", "text": "Hi, new order from Vel Hardware. Order ORD109: 40 cartons of SKU-OIL-5L, needed by 07:29."}
+{"author": "Ravi Kumar", "timestamp": "2026-12-04T04:33:00", "text": "Dock D3 is closed until 07:03 for repairs. Route new loading to D1."}
+{"author": "Kavitha Selvan", "timestamp": "2026-12-04T04:36:00", "text": "Price of SKU-DAL-10KG at Trichy warehouse is now Rs 1075 per unit (was Rs 985). Use the new rate from now."}
+{"author": "Deepa Ramasamy", "timestamp": "2026-12-04T04:47:00", "text": "Do not use D5 for loading until 07:17. Use D4 instead."}
+{"author": "Ganesh Murugan", "timestamp": "2026-12-04T04:48:00", "text": "WMS update: ORD206 assigned to dock D4 for loading."}
+{"author": "Meena Iyer", "timestamp": "2026-12-04T04:53:00", "text": "WMS update: ORD107 loaded at dock D2 and dispatched on vehicle TN-01-FT-2001."}
+{"author": "Hari Prasad", "timestamp": "2026-12-04T04:54:00", "text": "Sorry, we have to cancel order ORD304. Please do not load it."}
+{"author": "Vijay Kumar", "timestamp": "2026-12-04T04:57:00", "text": "Driver update: pickup truck for ORD206 will reach the gate around 06:12."}
+{"author": "Farhan Ali", "timestamp": "2026-12-04T05:02:00", "text": "Please cancel ORD101, we no longer need this order."}
+{"author": "Arjun Pandian", "timestamp": "2026-12-04T05:05:00", "text": "WMS update: ORD407 assigned to dock D3 for loading."}
+{"author": "Latha Bhat", "timestamp": "2026-12-04T05:06:00", "text": "Small change on ORD301: we need 100 cartons, earlier it was 80."}
+{"author": "Meena Iyer", "timestamp": "2026-12-04T05:15:00", "text": "WMS update: ORD103 assigned to dock D2 for loading."}
+{"author": "Arun Sharma", "timestamp": "2026-12-04T05:22:00", "text": "We want to place order ORD110, 60 cartons of SKU-SUGAR-50KG, delivery by 10:22 please."}
+{"author": "Ganesh Murugan", "timestamp": "2026-12-04T05:26:00", "text": "WMS update: ORD204 assigned to dock D4 for loading."}
+{"author": "Arjun Pandian", "timestamp": "2026-12-04T05:27:00", "text": "WMS update: stock of SKU-DAL-10KG after recount is 319 cartons."}
+{"author": "Latha Bhat", "timestamp": "2026-12-04T05:28:00", "text": "Hi, please change ORD301 to 80 cartons instead of 100. Everything else stays the same."}
+{"author": "Kavitha Selvan", "timestamp": "2026-12-04T05:34:00", "text": "Do not use D1 for loading until 06:34. Use D4 instead."}
+{"author": "Sathish Kannan", "timestamp": "2026-12-04T05:35:00", "text": "WMS update: ORD305 assigned to dock D1 for loading."}
+{"author": "Meena Iyer", "timestamp": "2026-12-04T05:38:00", "text": "WMS update: ORD109 loaded at dock D2 and dispatched on vehicle TN-01-ET-5422."}
+{"author": "Ganesh Murugan", "timestamp": "2026-12-04T05:39:00", "text": "WMS update: ORD205 loaded at dock D3 and dispatched on vehicle TN-58-CN-1796."}
+{"author": "Arjun Pandian", "timestamp": "2026-12-04T05:41:00", "text": "WMS update: ORD401 assigned to dock D4 for loading."}
+{"author": "Sathish Kannan", "timestamp": "2026-12-04T05:43:00", "text": "WMS update: ORD302 loaded at dock D4 and dispatched on vehicle TN-37-CL-7641."}
+{"author": "Ravi Kumar", "timestamp": "2026-12-04T05:49:00", "text": "Price of SKU-OIL-5L at Chennai warehouse is now Rs 810 per unit (was Rs 750). Use the new rate from now."}
+{"author": "Arjun Pandian", "timestamp": "2026-12-04T05:52:00", "text": "WMS update: stock of SKU-DAL-10KG after recount is 594 cartons."}
+{"author": "Deepa Ramasamy", "timestamp": "2026-12-04T05:55:00", "text": "Dock D2 is closed until 06:55 for repairs. Route new loading to D4."}
+{"author": "Kumaran Velu", "timestamp": "2026-12-04T06:00:00", "text": "TCI Express here. Truck for ORD401 is delayed on the highway, new ETA 07:30."}
+{"author": "Naveen Raj", "timestamp": "2026-12-04T06:02:00", "text": "Driver update: pickup truck for ORD303 will reach the gate around 06:42."}
+{"author": "Arjun Pandian", "timestamp": "2026-12-04T06:15:00", "text": "WMS update: ORD406 loaded at dock D2 and dispatched on vehicle TN-45-EX-7943."}
+{"author": "Lakshmi Narayanan", "timestamp": "2026-12-04T06:20:00", "text": "Please cancel ORD106, we no longer need this order."}
+{"author": "Sathish Kannan", "timestamp": "2026-12-04T06:26:00", "text": "WMS update: ORD306 assigned to dock D3 for loading."}
+{"author": "Priya Natarajan", "timestamp": "2026-12-04T06:32:00", "text": "Dock D2 is closed until 09:02 for repairs. Route new loading to D4."}
+{"author": "Ravi Kumar", "timestamp": "2026-12-04T06:34:00", "text": "Update: dock D3 is open again now. Ignore my earlier message about D3."}
+{"author": "Deepa Ramasamy", "timestamp": "2026-12-04T06:35:00", "text": "Update: dock D5 is open again now. Ignore my earlier message about D5."}
+{"author": "Sathish Kannan", "timestamp": "2026-12-04T06:36:00", "text": "WMS update: ORD305 assigned to dock D4 for loading."}
+{"author": "Sathish Kannan", "timestamp": "2026-12-04T06:37:00", "text": "WMS update: ORD305 assigned to dock D4 for loading."}
+{"author": "Latha Bhat", "timestamp": "2026-12-04T06:38:00", "text": "Small change on ORD303: we need 60 cartons, earlier it was 40."}
+{"author": "Ravi Kumar", "timestamp": "2026-12-04T06:42:00", "text": "Price of SKU-RICE-25KG at Chennai warehouse is now Rs 1410 per unit (was Rs 1450). Use the new rate from now."}
+{"author": "Mohan Das", "timestamp": "2026-12-04T06:51:00", "text": "Please cancel ORD206, we no longer need this order."}
+{"author": "Ramesh Thakur", "timestamp": "2026-12-04T06:56:00", "text": "Driver update: pickup truck for ORD303 will reach the gate around 07:36."}
+{"author": "Latha Bhat", "timestamp": "2026-12-04T07:03:00", "text": "Small change on ORD303: we need 40 cartons, earlier it was 60."}
+{"author": "Mohan Das", "timestamp": "2026-12-04T07:04:00", "text": "We want to place order ORD208, 80 cartons of SKU-OIL-5L, delivery by 12:04 please."}
+{"author": "Ravi Kumar", "timestamp": "2026-12-04T07:05:00", "text": "Do not use D3 for loading until 08:35. Use D1 instead."}
+{"author": "Kavitha Selvan", "timestamp": "2026-12-04T07:16:00", "text": "Dock D4 is closed until 08:16 for repairs. Route new loading to D1."}
+{"author": "Mohan Das", "timestamp": "2026-12-04T07:24:00", "text": "Small change on ORD208: we need 40 cartons, earlier it was 80."}
+{"author": "Suresh Babu", "timestamp": "2026-12-04T07:28:00", "text": "BlueDart here. Truck for ORD105 is delayed on the highway, new ETA 08:08."}
+{"author": "Ganesh Murugan", "timestamp": "2026-12-04T07:35:00", "text": "WMS update: ORD208 loaded at dock D5 and dispatched on vehicle TN-58-AN-3185."}
+{"author": "Deepa Ramasamy", "timestamp": "2026-12-04T07:41:00", "text": "Price of SKU-RICE-25KG at Coimbatore warehouse is now Rs 1510 per unit (was Rs 1450). Use the new rate from now."}
+{"author": "Ganesh Murugan", "timestamp": "2026-12-04T07:48:00", "text": "WMS update: ORD203 assigned to dock D4 for loading."}
+{"author": "Farhan Ali", "timestamp": "2026-12-04T07:56:00", "text": "Please book ORD111 for 60 cartons of SKU-RICE-25KG. Delivery due 12:56."}
+{"author": "Sanjay Nair", "timestamp": "2026-12-04T07:58:00", "text": "Driver update: pickup truck for ORD201 will reach the gate around 09:28."}
+{"author": "Ganesh Murugan", "timestamp": "2026-12-04T08:06:00", "text": "WMS update: ORD201 assigned to dock D5 for loading."}
+{"author": "Priya Natarajan", "timestamp": "2026-12-04T08:07:00", "text": "Price of SKU-RICE-25KG at Madurai warehouse is now Rs 1515 per unit (was Rs 1490). Use the new rate from now."}
+{"author": "Priya Natarajan", "timestamp": "2026-12-04T08:11:00", "text": "Repairs done, D2 can be used for loading again from now."}
+{"author": "Arun Sharma", "timestamp": "2026-12-04T08:23:00", "text": "We want to place order ORD112, 30 cartons of SKU-DAL-10KG, delivery by 13:23 please."}

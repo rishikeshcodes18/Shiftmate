@@ -1,0 +1,138 @@
+@import 'tailwindcss' source(none);
+@source "./**/*.{ts,tsx}";
+
+/* Values come from tokens.ts; this file only names them for Tailwind. */
+@theme inline {
+  --color-*: initial;
+  --color-transparent: transparent;
+  --color-sidebar: var(--sm-color-sidebar);
+  --color-page: var(--sm-color-page);
+  --color-card: var(--sm-color-card);
+  --color-raised: var(--sm-color-raised);
+  --color-primary: var(--sm-color-text-primary);
+  --color-secondary: var(--sm-color-text-secondary);
+  --color-tertiary: var(--sm-color-text-tertiary);
+  --color-hairline: var(--sm-color-hairline);
+  --color-accent: var(--sm-color-accent);
+  --color-on-accent: var(--sm-color-on-accent);
+  --color-positive: var(--sm-color-positive);
+  --color-negative: var(--sm-color-negative);
+
+  --radius-*: initial;
+  --radius-inner: var(--sm-radius-inner);
+  --radius-control: var(--sm-radius-control);
+  --radius-card: var(--sm-radius-card);
+  --radius-panel: var(--sm-radius-panel);
+  --radius-well: var(--sm-radius-well);
+
+  --font-sans: var(--sm-font-sans);
+  --font-mono: var(--sm-font-mono);
+
+  --text-*: initial;
+  --text-meta: 12px;
+  --text-meta--line-height: 16px;
+  --text-caption: 13px;
+  --text-caption--line-height: 20px;
+  --text-body: 14px;
+  --text-body--line-height: 20px;
+  --text-figure: 28px;
+  --text-figure--line-height: 32px;
+  --text-title: 28px;
+  --text-title--line-height: 36px;
+
+  --ease-*: initial;
+  --ease-standard: var(--sm-motion-ease);
+  --default-transition-timing-function: var(--sm-motion-ease);
+  --default-transition-duration: var(--sm-motion-press);
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    background: var(--sm-color-page);
+    color: var(--sm-color-text-primary);
+    font-family: var(--sm-font-sans);
+    font-size: 14px;
+    line-height: 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--sm-color-accent);
+    outline-offset: 2px;
+  }
+
+  select option {
+    background: var(--sm-color-raised);
+    color: var(--sm-color-text-primary);
+  }
+}
+
+@layer components {
+  .figures {
+    font-family: var(--sm-font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .control {
+    display: inline-flex;
+    height: 32px;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid var(--sm-color-hairline);
+    border-radius: var(--sm-radius-control);
+    background: var(--sm-color-card);
+    padding-inline: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+    transition-property: color, background-color, border-color, opacity;
+    transition-duration: var(--sm-motion-press);
+    transition-timing-function: var(--sm-motion-ease);
+  }
+
+  .control:hover:not(:disabled, [aria-disabled='true']) {
+    background: var(--sm-color-raised);
+  }
+
+  .control:disabled,
+  .control[aria-disabled='true'] {
+    cursor: not-allowed;
+    opacity: 0.4;
+  }
+
+  .control-primary,
+  .control-primary:hover:not(:disabled, [aria-disabled='true']) {
+    border-color: var(--sm-color-accent);
+    background: var(--sm-color-accent);
+    color: var(--sm-color-on-accent);
+  }
+
+  .control-primary:hover:not(:disabled, [aria-disabled='true']) {
+    opacity: 0.88;
+  }
+}
+
+/* The one live element: the playhead halo while the demo clock runs. */
+@keyframes playhead-live {
+  0%,
+  100% {
+    opacity: 0.15;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+.playhead-live {
+  animation: playhead-live 1600ms var(--sm-motion-ease) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .playhead-live {
+    animation: none;
+    opacity: 0.3;
+  }
+}

@@ -1,0 +1,61 @@
+# ShiftMate Evaluation Dashboard settings (see CLAUDE.md).
+
+# One entry per architecture process (D3):
+#   name      used in run ids; letters, digits, - and _
+#   base_url  where it listens. Use 127.0.0.1: "localhost" is rewritten to it,
+#             because on Windows it tries ::1 first and adds about 260 ms to
+#             every new connection. IPv6 only: http://[::1]:<port>
+#   type      arch or baseline
+#   label     optional name shown on the page
+#   mock      true only for backend.mock_arch, which is never a result. A mock
+#             answering under any other entry is reported down
+#
+# The base_url ports of A, B, C and the baselines are PLACEHOLDERS: none exists
+# yet. Replace each with the address the real process listens on.
+architectures:
+  - name: A
+    label: Architecture A
+    base_url: http://127.0.0.1:8101  # placeholder port
+    type: arch
+  - name: B
+    label: Architecture B
+    base_url: http://127.0.0.1:8102  # placeholder port
+    type: arch
+  - name: C
+    label: Architecture C
+    base_url: http://127.0.0.1:8103  # placeholder port
+    type: arch
+  - name: full-history
+    label: Full-history baseline
+    base_url: http://127.0.0.1:8104  # placeholder port
+    type: baseline
+  - name: sliding-window
+    label: Sliding-window baseline
+    base_url: http://127.0.0.1:8105  # placeholder port
+    type: baseline
+  # Development only: python -m backend.mock_arch (port 8100). It only echoes.
+  - name: mock
+    label: Mock (echo)
+    base_url: http://127.0.0.1:8100
+    type: arch
+    mock: true
+
+# Fixed answering model, used by every architecture and baseline.
+answering_model:
+  provider: ollama
+  model: llama3.2:3b
+
+# D5 counts tokens with the tokenizer of answering_model, read (never changed)
+# from the model file of the local Ollama install. No run starts without it.
+tokenizer:
+  # Ollama's model folder. null: OLLAMA_MODELS if set, else ~/.ollama/models
+  models_dir: null
+
+# Judge model for D7. Must never be Llama 3.2 3B.
+judge:
+  provider: ollama
+  model: qwen2.5:7b-instruct
+  temperature: 0
+
+# false: the clock keeps running while an escalation card is open.
+pause_on_escalation: false

@@ -1,0 +1,8 @@
+fastapi==0.165.1
+uvicorn==0.55.0
+httpx==0.29.0
+anyio==4.16.0
+pydantic==2.14.4
+PyYAML==6.0.4
+tiktoken==0.14.0
+pytest==9.2.0

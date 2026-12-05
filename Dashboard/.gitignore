@@ -1,0 +1,29 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Run output: ignore the contents, keep the folder
+runs/*
+!runs/.gitkeep
+
+# Frontend
+node_modules/
+frontend/dist/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-*
+*.sqlite-*
+*.sqlite3-*
+
+# Answer key: deliberately not tracked, back it up or share it separately
+data/answer_key.ndjson
